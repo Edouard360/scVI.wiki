@@ -54,3 +54,10 @@ This comes from the fact that the coupling layer are **conditional** coupling la
 ### Bits per dim
 
 A last takeaway for the day. bits per dim. This notion concerns comparing datasets with different number of pixels, or different number of genes. It is not relevant in biology however, since we usually downsample by taking the highest more variable genes.
+
+In [Glow: Generative Flow
+with Invertible 1×1 Convolutions](https://arxiv.org/pdf/1807.03039.pdf), they have better bits per dimension results than RealNVP, and VAPNEV ! There is still though the concern that there is no encoder, that the size of `Z` subspace is ~ the same as `X` = number of genes. 
+
+It seems they no longer model the logit of x, but they do still so pre/post-processing with "dequantization"-like method that might only apply to images. It might be important to do the same with our gene expression data, though not sure how to proceed. Also maybe conditional coupling layer might be possible with the piping of the batch_index information in the successive layers, but no sure about the outcome. 
+
+Finally we still have no ZINB modelling at all, or could we ?
