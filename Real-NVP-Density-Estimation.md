@@ -1,9 +1,11 @@
 ### Refs:
 
 
-[Deep Variational Inference Without Pixel-Wise Reconstruction](https://arxiv.org/pdf/1611.05209.pdf) [2016]
-[DENSITY ESTIMATION USING REAL NVP](https://openreview.net/pdf?id=HkpbnH9lx) [2017]
-[Glow: Generative Flow
+- [Deep Variational Inference Without Pixel-Wise Reconstruction](https://arxiv.org/pdf/1611.05209.pdf) [2016]
+
+- [DENSITY ESTIMATION USING REAL NVP](https://openreview.net/pdf?id=HkpbnH9lx) [2017]
+
+- [Glow: Generative Flow
 with Invertible 1×1 Convolutions](https://arxiv.org/pdf/1807.03039.pdf) [2018]
 
 ### Notes
