@@ -65,7 +65,7 @@ This comes from the fact that the coupling layer are **conditional** coupling la
 
 ### Bits per dim
 
-In this implementation(https://github.com/taesung89/real-nvp/blob/5ec7a22bbae529e44d60bd6664a7753ae6772dfa/real_nvp/nn.py#L245):  `256 = 16 * 16` is nb pixels in their images ? 
+In this [implementation](https://github.com/taesung89/real-nvp/blob/5ec7a22bbae529e44d60bd6664a7753ae6772dfa/real_nvp/nn.py#L245):  `256 = 16 * 16` is nb pixels in their images ? 
 
 ```python
   log_prob_x = log_density_x - K*tf.log(256.0)
