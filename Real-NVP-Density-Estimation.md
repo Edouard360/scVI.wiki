@@ -1,3 +1,13 @@
+### Refs:
+
+
+[Deep Variational Inference Without Pixel-Wise Reconstruction](https://arxiv.org/pdf/1611.05209.pdf) [2016]
+[DENSITY ESTIMATION USING REAL NVP](https://openreview.net/pdf?id=HkpbnH9lx) [2017]
+[Glow: Generative Flow
+with Invertible 1×1 Convolutions](https://arxiv.org/pdf/1807.03039.pdf) [2018]
+
+### Notes
+
 A latent variable `z` of the **same dimensions** as the original input `x` gets transformed to give that final input through a bijective function `f()`. In particular, there is no approximate inference via **an encoder**. Rather, we use directly the inverse transformation `f^{-1}` to go from x to z.  
 
 > X could be of dimensions 28*28 = 784 for MNIST or 558 genes for the Cortex Dataset for instance - Z would be of the same dimension.
