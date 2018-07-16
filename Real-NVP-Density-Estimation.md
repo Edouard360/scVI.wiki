@@ -65,7 +65,11 @@ This comes from the fact that the coupling layer are **conditional** coupling la
 
 ### Bits per dim
 
-In this implementation:  `256 = 16 * 16` is nb pixels in their images ? 
+In this implementation(https://github.com/taesung89/real-nvp/blob/5ec7a22bbae529e44d60bd6664a7753ae6772dfa/real_nvp/nn.py#L245):  `256 = 16 * 16` is nb pixels in their images ? 
+
+```python
+  log_prob_x = log_density_x - K*tf.log(256.0)
+```
 
 A last takeaway for the day. bits per dim. This notion concerns comparing datasets with different number of pixels, or different number of genes. It is not relevant in biology however, since we usually downsample by taking the highest more variable genes.
 
