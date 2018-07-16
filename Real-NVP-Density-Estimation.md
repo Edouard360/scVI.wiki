@@ -65,6 +65,8 @@ This comes from the fact that the coupling layer are **conditional** coupling la
 
 ### Bits per dim
 
+In this implementation:  `256 = 16 * 16` is nb pixels in their images ? 
+
 A last takeaway for the day. bits per dim. This notion concerns comparing datasets with different number of pixels, or different number of genes. It is not relevant in biology however, since we usually downsample by taking the highest more variable genes.
 
 In [Glow: Generative Flow
