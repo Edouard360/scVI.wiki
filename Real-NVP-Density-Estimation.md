@@ -71,6 +71,25 @@ In this [implementation](https://github.com/taesung89/real-nvp/blob/5ec7a22bbae5
   log_prob_x = log_density_x - K*tf.log(256.0)
 ```
 
+In the Glow [implementation](https://github.com/openai/glow/blob/1f1352977cb1b21c7c0aa83b08efb24dfc216663/model.py#L84):
+
+```python
+    def encoder(z, objective):
+
+        for i in range(hps.n_levels):
+            z, objective = revnet2d(str(i), z, objective, hps)
+            if i < hps.n_levels-1:
+                z, objective = split2d("pool"+str(i), z, objective=objective)
+
+        return z, objective
+```
+
+And then there is:
+
+```python
+z = Z.unsqueeze2d(z, 2)  # 8x8x12 -> 16x16x3
+```
+
 A last takeaway for the day. bits per dim. This notion concerns comparing datasets with different number of pixels, or different number of genes. It is not relevant in biology however, since we usually downsample by taking the highest more variable genes.
 
 In [Glow: Generative Flow
